@@ -1,0 +1,10 @@
+{
+  "shop_name": "ZEESHAN ELECTRIC STORE",
+  "shop_address": "Railway Road, Nankana Sahib",
+  "shop_phone": "0300-0000000",
+  "shop_email": "",
+  "sale_dir": "C:/ZeeshanPOS/SaleBills",
+  "return_dir": "C:/ZeeshanPOS/ReturnBills",
+  "excel_dir": "C:/download",
+  "color_theme": "amber"
+}
